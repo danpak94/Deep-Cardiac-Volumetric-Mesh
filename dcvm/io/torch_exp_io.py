@@ -31,7 +31,7 @@ def load_config(exp_dir):
 def load_checkpoint(filepath, model=None, optimizer=None, scheduler=None, map_location=torch.device('cuda')):
     if not os.path.isfile(filepath):
         raise("File doesn't exist {}".format(filepath))
-    checkpoint = torch.load(filepath, map_location=map_location)
+    checkpoint = torch.load(filepath, map_location=map_location, weights_only=False)
     if model:
         model.load_state_dict(checkpoint['model'])
     if optimizer:

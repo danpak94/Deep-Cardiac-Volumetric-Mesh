@@ -1,0 +1,23 @@
+[project]
+name = "dcvm"
+version = "0.1.0" # Or your desired version
+description = "dcvm package"
+readme = "README.md" # If you have a README file
+requires-python = ">=3.12" # Minimum Python version
+license = { file = "LICENSE" } # If you have a LICENSE file
+authors = [
+    { name = "Daneil Pak", email = "daniel.pak@yale.edu" },
+]
+dependencies = [ # Your package dependencies
+    "numpy==1.26.4",
+    "vtk==9.5.2",
+    "pyvista==0.43.0",
+    "torch>=2.9.0",
+    "torchvision>=0.22.0",
+    "scipy",
+]
+
+[tool.setuptools]
+packages = [
+    "dcvm",
+]
